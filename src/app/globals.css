@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #12100e;
+  --bg-raise: #1b1714;
+  --bg-soft: #241f1a;
+  --ink: #f6efe4;
+  --muted: #b7aa9a;
+  --line: rgba(246, 239, 228, 0.12);
+  --copper: #e3a15c;
+  --copper-deep: #c47b32;
+  --sage: #8fbfa8;
+  --rose: #e08b7a;
+  --exact: #8fbfa8;
+  --high: #e3a15c;
+  --medium: #d4c07a;
+  --unmatched: #e08b7a;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --font-sans: var(--font-outfit);
+  --font-serif: var(--font-fraunces);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(227, 161, 92, 0.16), transparent 55%),
+    radial-gradient(900px 420px at 100% 0%, rgba(143, 191, 168, 0.1), transparent 50%),
+    var(--bg);
+  color: var(--ink);
+  font-family: var(--font-outfit), sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+.groove {
+  background-image: repeating-radial-gradient(
+    circle at 50% 50%,
+    rgba(246, 239, 228, 0.05) 0 1px,
+    transparent 1px 7px
+  );
+}
