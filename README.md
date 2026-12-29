@@ -4,8 +4,23 @@ Playlist Bridge is an open-source web app for moving a music playlist from one s
 
 The core flow works with no API keys: import, match, review, and export.
 
+Live app: [playlist-bridge.apps.grok.bot](https://playlist-bridge.apps.grok.bot)
+
 **Author:** Madhusudhanan G  
 **License:** MIT
+
+## Demo
+
+Desktop walkthrough of the sample playlist: import, match, review, and transfer.
+
+<video src="docs/demo/demo.mp4" controls width="720"></video>
+
+[Watch the desktop demo](docs/demo/demo.mp4) · [Mobile demo](docs/demo/demo-mobile.mp4) · [Transfer screen](docs/demo/demo-transfer.mp4)
+
+![Desktop home](docs/demo/screenshots/desktop-home.png)
+![Match review](docs/demo/screenshots/desktop-review.png)
+![Transfer options](docs/demo/screenshots/desktop-transfer.png)
+![Mobile home](docs/demo/screenshots/mobile-home.png)
 
 ## Supported platforms
 
